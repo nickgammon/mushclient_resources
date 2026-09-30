@@ -1555,6 +1555,10 @@
 #define ID_WINDOW_RESTORE               33051
 #define ID_EDIT_CONVERTCLIPBOARDFORUMCODES 33052
 #define ID_POPUP_HELP                   33053
+#define ID_GAME_TRACE_IDLE_TICKS        33054
+#define ID_GAME_TRACE_DISPLAY           33055
+#define ID_GAME_TRACE_OTHER             33056
+#define ID_GAME_TRACE_REPEATING_TIMERS  33057
 
 // Next default values for new objects
 // 
@@ -1562,7 +1566,7 @@
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_3D_CONTROLS                     1
 #define _APS_NEXT_RESOURCE_VALUE        348
-#define _APS_NEXT_COMMAND_VALUE         33054
+#define _APS_NEXT_COMMAND_VALUE         33058
 #define _APS_NEXT_CONTROL_VALUE         2897
 #define _APS_NEXT_SYMED_VALUE           312
 #endif

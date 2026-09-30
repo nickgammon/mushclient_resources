@@ -4772,7 +4772,15 @@ BEGIN
                                                 ID_GAME_EDITSCRIPTFILE
         MENUITEM "&Reload Script File\tShift+Ctrl+R", 
                                                 ID_GAME_RELOAD_SCRIPT_FILE
-        MENUITEM "Tr&ace\tCtrl+Alt+T",          ID_GAME_TRACE
+        POPUP "Tr&ace"
+        BEGIN
+            MENUITEM "&Enabled\tCtrl+Alt+T",     ID_GAME_TRACE
+            MENUITEM SEPARATOR
+            MENUITEM "&Ticks (High Frequency)", ID_GAME_TRACE_IDLE_TICKS
+            MENUITEM "&Display Updates",         ID_GAME_TRACE_DISPLAY
+            MENUITEM "&Repeating Timers",        ID_GAME_TRACE_REPEATING_TIMERS
+            MENUITEM "&Aliases, Triggers, Non-display Callbacks, Non-repeating Timers", ID_GAME_TRACE_OTHER
+        END
         MENUITEM SEPARATOR
         MENUITEM "Reset All Timers\tShift+Ctrl+T", ID_GAME_RESETALLTIMERS
         MENUITEM SEPARATOR
@@ -6052,7 +6060,11 @@ BEGIN
                             "Gets the attributes of the first character of the selection"
     ID_VIEW_FULLSCREENMODE  "Uses the full screen area"
     ID_EDIT_NOTESWORKAREA   "Opens a notepad window for working on long commands etc.\nNotepad"
-    ID_GAME_TRACE           "Trace triggers/aliases/timers/scripts"
+    ID_GAME_TRACE           "Enable or disable tracing for the selected groups"
+    ID_GAME_TRACE_IDLE_TICKS "Trace high-frequency plugin ticks"
+    ID_GAME_TRACE_DISPLAY   "Trace output drawing, screen drawing, chat display, output resizing, and selection changes"
+    ID_GAME_TRACE_REPEATING_TIMERS "Trace all repeating timers, including slow and daily timers"
+    ID_GAME_TRACE_OTHER     "Trace aliases, triggers, non-display callbacks, non-repeating timers, and TraceOut messages"
     ID_LOG_FILE_NAME        "Log file name"
 END
 
